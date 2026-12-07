@@ -183,9 +183,7 @@ I'm always interested in engineering challenges, innovative software products, b
     <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail" />
   </a>
 </p>
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%">
-</p>
+
 <div align="center">
 
 ### Thanks for visiting my profile!
