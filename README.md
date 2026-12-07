@@ -1,136 +1,193 @@
+
 <div align="center">
 
-# 👋 Hello, I'm Serhat Durduran
+# Serhat Durduran
 
-### Software Developer | ASP.NET Core | Backend Engineer | AI & Automation Enthusiast
+### Software Engineer | Backend & Enterprise Systems | AI & Automation
 
-Building scalable business applications, enterprise systems, AI-powered solutions, and cloud-native platforms.
+**Building scalable software, intelligent business solutions and high-performance systems.**
 
-<p>
+<br/>
+
 <a href="https://www.linkedin.com/in/drnserhat/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:durduranserhat@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
 </a>
-</p>
+<a href="https://github.com/drnserhat">
+  <img src="https://img.shields.io/badge/GitHub-drnserhat-181717?style=flat-square&logo=github" />
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=drnserhat&style=for-the-badge"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=drnserhat&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-# 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a software developer focused on backend development, enterprise systems, cloud-native applications, and AI-powered automation.
+I'm a Software Engineer focused on designing and developing scalable backend systems, enterprise applications and intelligent automation solutions.
 
-- 🔹 ASP.NET Core & Clean Architecture
-- 🔹 REST API Development
-- 🔹 MSSQL, PostgreSQL & MySQL
-- 🔹 Linux & Windows Server Management
-- 🔹 Docker & Cloud Deployments
-- 🔹 AI & Agentic Systems
-- 🔹 Enterprise Software Solutions
-- 🔹 System Integration & Automation
+My primary ecosystem is **C# and ASP.NET Core**, with experience in modern software architecture, database optimization, distributed systems, mobile development and cloud infrastructure.
+
+I enjoy turning complex business requirements into reliable, maintainable and high-performance software.
+
+- **Backend Engineering:** ASP.NET Core, .NET 10, REST APIs, Clean Architecture
+- **Architecture:** Modular Monolith, Onion Architecture, CQRS, MediatR
+- **Database Engineering:** PostgreSQL, Microsoft SQL Server, MySQL
+- **Real-time Systems:** SignalR, MQTT, RabbitMQ
+- **Mobile Development:** .NET MAUI, Android
+- **Infrastructure:** Docker, Linux, Windows Server, CI/CD
+- **AI & Automation:** LLM Integration, AI Agents, Agentic Workflows
+- **Enterprise Solutions:** POS, ERP, SaaS, Business Automation
 
 ---
 
-# 📊 GitHub Statistics
+## 🛠️ Technology Stack
+
+### Backend & Architecture
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,python" />
+</p>
+
+`ASP.NET Core` · `.NET 10` · `Entity Framework Core` · `Dapper` · `LINQ` · `MediatR` · `CQRS` · `REST API` · `SignalR`
+
+### Frontend & Mobile
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,bootstrap" />
+</p>
+
+`Next.js` · `React` · `Vue.js` · `JavaScript` · `TypeScript` · `.NET MAUI` · `XAML`
+
+### Databases & Data
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite" />
+</p>
+
+`PostgreSQL` · `Microsoft SQL Server` · `MySQL` · `Redis` · `Garnet` · `EF Core` · `Query Optimization`
+
+### Messaging & Distributed Systems
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rabbitmq,docker" />
+</p>
+
+`RabbitMQ` · `MQTT` · `SignalR` · `Background Services` · `Distributed Caching` · `Async Processing`
+
+### DevOps & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,azure,aws,gcp,git,github,nginx" />
+</p>
+
+`Docker` · `Linux` · `Windows Server` · `IIS` · `Traefik` · `Dokploy` · `Azure` · `Google Cloud` · `AWS` · `CI/CD`
+
+### AI & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,github,vscode,visualstudio" />
+</p>
+
+`LLM Integration` · `AI Agents` · `Agentic Workflows` · `Prompt Engineering` · `Automation` · `OpenAI` · `DeepSeek` · `Cursor` · `OpenCode`
+
+---
+
+## 🧩 Engineering Focus
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏢 Enterprise Applications
+
+- POS & Restaurant Management
+- ERP & Business Applications
+- Multi-tenant SaaS Platforms
+- Payment & Marketplace Integrations
+- Operational Management Systems
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ System Engineering
+
+- Clean & Onion Architecture
+- High-performance APIs
+- Database Optimization
+- Real-time Communication
+- Distributed Background Processing
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Mobile Engineering
+
+- .NET MAUI
+- Android Applications
+- Offline-first Architecture
+- Real-time Adisyon Systems
+- Push Notifications & Synchronization
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI & Automation
+
+- LLM-powered Applications
+- AI Coding Agents
+- Workflow Automation
+- Intelligent Integrations
+- Agentic Development Workflows
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=drnserhat&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drnserhat&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="100%" src="./github-metrics.svg" alt="GitHub Metrics" />
 </p>
 
 ---
 
-# 🔥 Contribution Streak
+## ⚡ Currently Exploring
+
+- AI-powered software engineering and autonomous agents
+- High-performance .NET and distributed application architecture
+- Scalable multi-tenant systems
+- Mobile application performance and offline synchronization
+- Intelligent business process automation
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in engineering challenges, innovative software products, backend architecture, AI-powered applications and meaningful collaborations.
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=drnserhat&theme=tokyonight&hide_border=true"/>
+  <a href="https://www.linkedin.com/in/drnserhat/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:durduranserhat@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail" />
+  </a>
 </p>
-
----
-
-# 📈 Activity Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=drnserhat&theme=tokyo-night"/>
-</p>
-
----
-# ⚡ Development Statistics
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=drnserhat&theme=tokyonight" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=drnserhat&theme=tokyonight&utcOffset=3" />
-</p>
-
----
-
-# 💻 Technology Stack
-
-## Backend
-
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=.net)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-
-## Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap)
-
-## Databases
-
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-
-## Infrastructure & DevOps
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq)
-
-## Cloud
-
-![Azure](https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-F8BC0C?style=for-the-badge&logo=google-cloud)
-
----
-
-# 📚 Interests
-
-- Software Architecture
-- Enterprise Systems
-- Cloud Computing
-- Distributed Systems
-- Artificial Intelligence
-- Agentic AI
-- DevOps
-- Automation Platforms
-
----
-
-# 📫 Contact
-
-- 📧 **durduranserhat@gmail.com**
-- 💼 **LinkedIn:** https://www.linkedin.com/in/drnserhat/
-
----
 
 <div align="center">
 
-### Thanks for visiting my profile 👋
+### Thanks for visiting my profile!
 
-Always open to collaboration, interesting projects, and new opportunities.
+*Building systems. Solving problems. Automating the future.*
 
 </div>
